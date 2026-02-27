@@ -633,7 +633,7 @@ async def send_notification(request: NotificationRequest):
             event_type=request.event_type,
             message=request.message,
             dedupe_key=request.dedupe_key,
-            priority=request.priority_hint,
+            priority_hint=request.priority_hint,
             expires_at=request.expires_at
         )
         
